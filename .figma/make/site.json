@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A pharmacy management app that helps pharmacy teams manage operations using an interface aligned with their existing database.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
